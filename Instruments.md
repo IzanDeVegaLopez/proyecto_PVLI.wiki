@@ -1,4 +1,4 @@
-All the instruments in the game\
+Instruments are pieces of equipment that you can use in musical battle. You can carry up to three in any given moment \
 ![Recorder](https://github.com/user-attachments/assets/cccbc782-4db6-4a88-88a7-dbfd250bbdeb)
 Flauta 
 
