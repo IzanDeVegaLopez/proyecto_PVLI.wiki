@@ -26,7 +26,7 @@ A note with silent will not move forward while it has silent charges. Silent is 
 Moves this note to up row, and creates a copy of the current note on down row. The copy created has all effects and modifiers the original note had.
 
 * Accompaniment \
-A note with accompaniment will react when touching another ally note. When this happens it can apply effects to the collided note and also to self. The actual effects applied can be wildly and are described on each instrument or artifact that interacts with accompaniment.
+A note with accompaniment will react when touching another ally note. When this happens it can apply effects to the collided note and also to self. The actual effects applied can be wildly differents and are described on each instrument or artifact that interacts with accompaniment.
 
 * Clash\
-A note with accompaniment will react when touching an enemy note. When this happens it can apply effects to the collided note and also to self. The actual effects applied can be wildly and are described on each instrument or artifact that interacts with accompaniment.
+A note with clash will react when touching an enemy note. When this happens it can apply effects to the collided note and also to self. The actual effects applied can be wildly differents and are described on each instrument or artifact that interacts with clash.
